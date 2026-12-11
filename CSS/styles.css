@@ -1,0 +1,98 @@
+.navbar {
+    border-bottom: 3px solid #EBE6D9;
+}
+
+span {
+    width: 35%;
+}
+
+.icon {
+    background-color: #FE4525;
+}
+
+.right-part img {
+    width: 35px;
+    border: 2px solid #FFB86A;
+}
+
+.right-part i {
+    cursor: pointer;
+    transition: 0.3s;
+    color: #4A5565;
+}
+
+.right-part i:hover {
+    color: #FE4525;
+}
+
+.section-left {
+    width: 40%;
+}
+
+.section-right {
+    width: 60%;
+}
+
+.special {
+    top: 30px;
+    left: 30px;
+}
+
+.special1 {
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.special2 {
+    color: #078636;
+    background-color: #DBFCE7;
+    width: fit-content;
+}
+
+.special3 {
+    color: #1447E6;
+    background-color: #DBEAFE;
+    width: fit-content;
+}
+
+.special4 {
+    color: #FE4525;
+    background-color: #FFEDD4;
+}
+
+ol {
+    background-color: #FFF9EC;
+    line-height: 2;
+    color: #364153;
+}
+
+.nav .nav-pills li {
+    font-weight: bold;
+}
+
+.nav-pills .nav-link {
+    color: #6A7282;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: #F55008;
+    border-bottom: 2px solid #F55008;
+    background-color: white;
+    border-radius: 0;
+}
+
+#pills-tabContent>div {
+    border-block: 2px solid #F2F3F5;
+    padding-block: 20px;
+}
+
+.recipe-btn {
+    background: linear-gradient(to right, #ff6a00, #ff293f);
+    transition: transform 0.3s ease;
+    width: fit-content;
+}
+
+.recipe-btn:hover {
+    transform: scale(1.02);
+}
